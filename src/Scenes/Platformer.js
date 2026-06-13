@@ -40,11 +40,11 @@ class Platformer extends Phaser.Scene {
         this.load.scenePlugin('AnimatedTiles', './lib/AnimatedTiles.js', 'animatedTiles', 'animatedTiles');
 
         this.load.audio('bgmusic', 'assets/bgmusic.mp3');
-        this.load.audio('lostSfx', 'assets/lost.ogg');
-        this.load.audio('jumpSfx', 'assets/jump.ogg');
-        this.load.audio('winSfx', 'assets/winning.ogg');
-        this.load.audio('foodSfx', 'assets/food.ogg');
-        this.load.audio('powerupSfx', 'assets/powerup.ogg');
+        this.load.audio('lostSfx', 'assets/lost.mp3');
+        this.load.audio('jumpSfx', 'assets/jump.mp3');
+        this.load.audio('winSfx', 'assets/winning.mp3');
+        this.load.audio('foodSfx', 'assets/food.mp3');
+        this.load.audio('powerupSfx', 'assets/powerup.mp3');
         this.load.audio('slowdownSfx', 'assets/slowdowns.ogg');
 
     }
