@@ -1,0 +1,150 @@
+{
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "#tilemap_packed": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/Users/annazhang/cmpm120/Game3/gametile_lvl2.tmx": {
+            "expandedObjectLayers": [
+                6,
+                4,
+                5,
+                3
+            ],
+            "scale": 1,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 431.5,
+                "y": 208
+            }
+        },
+        "/Users/annazhang/cmpm120/Game3/gametile_lvl2.tmx#tilemap_packed": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/Users/annazhang/cmpm120/Pathfinder/assets/gametile_lvl5.tmx": {
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 928.5,
+                "y": 261
+            }
+        },
+        "/Users/annazhang/cmpm120/Pathfinder/assets/gametile_lvl5.tmx#tilemap_packed": {
+            "dynamicWrapping": true,
+            "scaleInDock": 1
+        },
+        "/Users/annazhang/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx": {
+            "scale": 1.29,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 319.7674418604651,
+                "y": 199.99999999999994
+            }
+        },
+        "/Users/annazhang/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx#kenney-tiny-town": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "/Users/annazhang/cmpm120/PlatformImprovement/assets/platformer-level-1.tmx": {
+            "scale": 0.92,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 328.804347826087,
+                "y": 264.1304347826087
+            }
+        },
+        "/Users/annazhang/cmpm120/PlatformImprovement/assets/platformer-level-1.tmx#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "Game3.tmx": {
+            "expandedObjectLayers": [
+                8,
+                10,
+                9,
+                7
+            ],
+            "scale": 1.2016,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 361.6011984021305,
+                "y": 219.70705725699065
+            }
+        },
+        "Game3.tmx#tilemap_packed": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "gametile_lvl1.tmx": {
+            "expandedObjectLayers": [
+                6,
+                4,
+                5,
+                3,
+                7
+            ],
+            "scale": 1,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 1814.5,
+                "y": 262
+            }
+        },
+        "gametile_lvl1.tmx#tilemap_packed": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "gametile_lvl3.tmx": {
+            "expandedObjectLayers": [
+                6,
+                8,
+                2,
+                5
+            ],
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 437.5,
+                "y": 307
+            }
+        },
+        "gametile_lvl3.tmx#tilemap_packed": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1
+        }
+    },
+    "frame.defaultDuration": 150,
+    "last.exportedFilePath": "/Users/annazhang/cmpm120/Game3/assets",
+    "last.imagePath": "/Users/annazhang/cmpm120/Game3/assets",
+    "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 18,
+    "map.tileWidth": 18,
+    "map.width": 60,
+    "openFiles": [
+        "Game3.tmx",
+        "/Users/annazhang/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx"
+    ],
+    "project": "Game3.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "/Users/annazhang/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx",
+        "Game3.tmx",
+        "/Users/annazhang/cmpm120/PlatformImprovement/assets/platformer-level-1.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 18,
+        "width": 18
+    },
+    "tileset.type": 1
+}
